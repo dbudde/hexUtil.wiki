@@ -15,3 +15,18 @@ Converts a decimal based number to a hexadecimal string representation.
         hex2 = hexUtil.decimalToHex(510);
     </cfscript>
 <br>
+
+
+### hexCharToDecimal(char) - returns numeric
+Converts a hex based character to it's decimal based value (0 - 15).
+
+#### Arguments
+* **char** - (string / required) A single hexadecimal character to be converted.
+
+#### Usage
+    <cfset value = hexUtil.hexCharToDecimal("5") />
+    
+    <cfscript>
+        value2 = hexUtil.hexCharToDecimal("B");
+    </cfscript>
+<br>
