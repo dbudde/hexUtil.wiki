@@ -30,3 +30,33 @@ Converts a hex based character to it's decimal based value (0 - 15).
         value2 = hexUtil.hexCharToDecimal("B");
     </cfscript>
 <br>
+
+
+### hexToDecimal(hexValue) - returns numeric
+Converts a hex based value to an decimal based value.
+
+#### Arguments
+* **hexValue** - (string / required) A hexadecimal string to be converted.
+
+#### Usage
+    <cfset value = hexUtil.hexToDecimal("FF00FF") />
+    
+    <cfscript>
+        value2 = hexUtil.hexToDecimal("BC14BC");
+    </cfscript>
+<br>
+
+
+### isHex(hexValue) - returns boolean
+Determines whether the *hexValue* argument is a hexadecimal string.
+
+#### Arguments
+* **hexValue** - (string / required) A string to be test whether it is hexadecimal.
+
+#### Usage
+    <cfset isHexValue = hexUtil.isHex("FF00FF") />
+    
+    <cfscript>
+        isHexValue2 = hexUtil.isHex("BC14BC");
+    </cfscript>
+<br>
